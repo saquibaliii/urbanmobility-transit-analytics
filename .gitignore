@@ -1,0 +1,15 @@
+﻿# Raw data files (keep large CSVs out of Git)
+*.csv
+data/raw/
+
+# Python & notebooks
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
