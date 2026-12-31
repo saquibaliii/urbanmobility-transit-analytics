@@ -1,0 +1,64 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 5 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 1917 >>
+stream
+BT
+/F1 9.5 Tf
+48 752 Td
+14 TL
+(URBANMOBILITY TRANSIT ANALYTICS - WEEK 11 INTEGRATION & CRITERIA REVIEW) Tj T*
+(Scope: End-to-end audit across Weeks 1-10 against all 5 acceptance criteria) Tj T*
+() Tj T*
+(1. CRITERIA-TO-EVIDENCE TABLE) Tj T*
+(- Graph-based route analysis for 30+ routes | MET | week4 PDF, SQL & NetworkX script:) Tj T*
+(  34 routes, 83 active stops \(7 unused of 90\), 306 directed legs \(seq > 1\).) Tj T*
+(- Delay pattern heatmap | MET | week5 heatmap PNG/notebook & week6 deep-dive script:) Tj T*
+(  24,000 un-imputed trips, 10 hours in 7-21, median 5.30 min, P95 14.00 min, max 24.10) Tj T*
+(min.) Tj T*
+(- 5 optimization recommendations with data support | PARTLY MET | week7 PDF & notebook:) Tj T*
+(  Thresholds verified \(14.00m P95, 1.92km Q3, 59 Q3 load\); rupee cost rates absent in) Tj T*
+(CSVs.) Tj T*
+(- Dashboard updates from CSV feed | MET | week8 GeoJSON/GIS & week9 SQL/append QA:) Tj T*
+(  WGS84 bounds \(18.45-18.58 lat, 73.80-73.92 lon\) and +1 append \(24,000 -> 24,001 trips\).) Tj T*
+(- Mock stakeholder presentation | PARTLY MET | week10 6-slide PDF & notebook:) Tj T*
+(  4 question-labeled charts complete; added 10-minute slide pacing in Week 11.) Tj T*
+() Tj T*
+(2. TOP 3 GAPS CLOSED & UNFINISHED ITEMS) Tj T*
+(- Gap 1 closed: Added week11/verify_integration.py checking all 4 p133_* CSVs in one run.) Tj T*
+(- Gap 2 closed: Sized recommendation exposure using share of trips/legs crossing P95/Q3.) Tj T*
+(- Gap 3 closed: Locked 10-minute pacing across Slides 1-6 \(1.5 / 2 / 1.5 / 2 / 1.5 / 1.5) Tj T*
+(min\).) Tj T*
+(- Open \(not in source pack\): City-A vs City-B lookup tag and depot vehicle/shift cost) Tj T*
+(rates.) Tj T*
+() Tj T*
+(3. BUSINESS-HEAD REVIEW REQUEST) Tj T*
+(- Confirm priority pilot on routes > 14.00 min P95 delay and legs > 1.92 km Q3 spacing.) Tj T*
+(- Provide route-to-city mapping for the 2 metro cities and disposition of 7 unused stops.) Tj T*
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000002210 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2280
+%%EOF
