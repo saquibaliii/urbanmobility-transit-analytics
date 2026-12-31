@@ -14,3 +14,5 @@ pip install pandas networkx
 python week4/week4_graph_pipeline.py
 python week5/week5_delay_heatmap_prep.py
 ```
+
+- week6/ — Deep-dive validation PDF and week6_delay_deepdive.py
