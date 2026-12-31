@@ -20,3 +20,5 @@ python week5/week5_delay_heatmap_prep.py
 - week7/ — 5 optimization recommendations PDF, 4 labeled charts, and week7_optimization_analysis.ipynb
 
 - week7/ — 5 optimization recommendations PDF, 4 labeled charts, and week7_optimization_analysis.ipynb
+
+- week8/ — CSV-feed GIS refresh plan PDF, GeoJSON export, stop-grid map, and week8_csv_feed_gis.ipynb
