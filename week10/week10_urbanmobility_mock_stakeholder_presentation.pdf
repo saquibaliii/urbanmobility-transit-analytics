@@ -1,0 +1,99 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 7 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 2782 >>
+stream
+BT
+/F1 9.5 Tf
+48 752 Td
+14 TL
+(URBANMOBILITY TRANSIT ANALYTICS - WEEK 10 MOCK STAKEHOLDER PRESENTATION) Tj T*
+(Acceptance criterion: mock stakeholder presentation | Skill: Dashboard | Data:) Tj T*
+(p133_route_stops.csv) Tj T*
+() Tj T*
+(SLIDE 1: EXECUTIVE BRIEF & CLEANED DATA SCOPE) Tj T*
+(- Intra-city network scoped strictly to p133_routes.csv \(34 routes, 0 nulls, 0 dupes\).) Tj T*
+(- p133_route_stops.csv has 340 rows \(34 origin rows at seq=1, 0.00 km; 306 directed legs) Tj T*
+(at seq>1\).) Tj T*
+(- p133_stops.csv has 90 stops \(18 per zone across 5 zones\): 83 active, 7 unused isolated.) Tj T*
+(- p133_segment_trips.csv has 24,000 un-imputed trips across 91 dates and 10 hours in 7-21.) Tj T*
+(- Separate 20-route inter-city da_* files \(149-1,980 km\) excluded from city dashboard) Tj T*
+(KPIs.) Tj T*
+() Tj T*
+(SLIDE 2: DELAY RELIABILITY & RECOVERY BUFFER PRIORITY) Tj T*
+(- Delay is right-skewed: median 5.30 min, mean 5.98 min, P95 14.00 min, max 24.10 min.) Tj T*
+(- Action: Add terminal recovery buffers at sequence-10 stops on routes above 14.00 min) Tj T*
+(P95.) Tj T*
+(- Visual: outputs/slide2_priority_delay_routes.png) Tj T*
+() Tj T*
+(SLIDE 3: CORRIDOR SPACING & SHORT-TURN CANDIDATES) Tj T*
+(- Across 306 directed legs, km_from_previous has median 1.36 km, Q3 1.92 km, max 2.40 km.) Tj T*
+(- Action: Pilot peak short-turns on legs above 1.92 km where congestion exceeds Q3 \(1.92\).) Tj T*
+(- Visual: outputs/slide3_leg_spacing.png) Tj T*
+() Tj T*
+(SLIDE 4: DEMAND, CONGESTION & HUB TRANSFER PACING) Tj T*
+(- Boardings average 40.77 per trip \(median 38.00, Q3 59, P95 72.00, max 98\).) Tj T*
+(- Congestion index spans 1.00-3.00 \(median 1.54, P95 2.43\).) Tj T*
+(- Action: Stagger departures 2-3 min at top shared stops and shift headways to Q3>=59) Tj T*
+(hours.) Tj T*
+(- Visual: outputs/slide4_hourly_demand_congestion.png) Tj T*
+() Tj T*
+(SLIDE 5: WORKING EVIDENCE LOG \(CHART -> QUESTION -> KEY NUMBER\)) Tj T*
+(1. slide1_network_scope.png | Clean nodes & legs? | 34 routes, 83 active / 7 unused, 306) Tj T*
+(legs.) Tj T*
+(2. slide2_priority_delay_routes.png | Which routes need buffers? | P95 14.00 min \(max) Tj T*
+(24.10\).) Tj T*
+(3. slide3_leg_spacing.png | Which legs exceed normal spacing? | 306 legs, Q3 1.92 km.) Tj T*
+(4. slide4_hourly_demand_congestion.png | Peak load + congestion hours? | 24,000 trips, Q3) Tj T*
+(59.) Tj T*
+() Tj T*
+(SLIDE 6: ACCEPTANCE CHECK & REMAINING ITEMS BEFORE FINAL SIGN-OFF) Tj T*
+(- Met: Cleaned p133_* dataset, 5 data-backed recommendations, 4 labeled dashboard visuals.) Tj T*
+(- Met: Reconciled KPIs \(34 routes, 306 legs, 83 active stops, 24,000 unique trips\) + CSV) Tj T*
+(refresh.) Tj T*
+(- Still missing \(for Week 11-12 final handoff\): Live recorded rehearsal timing, depot) Tj T*
+(fleet/shift) Tj T*
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 7 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 146 >>
+stream
+BT
+/F1 9.5 Tf
+48 752 Td
+14 TL
+(  cost rates not included in p133_*, and explicit city-A vs city-B labels for the 2 metro) Tj T*
+(cities.) Tj T*
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000247 00000 n 
+0000003081 00000 n 
+0000003207 00000 n 
+0000003404 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+3474
+%%EOF
