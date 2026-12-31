@@ -16,3 +16,5 @@ python week5/week5_delay_heatmap_prep.py
 ```
 
 - week6/ — Deep-dive validation PDF and week6_delay_deepdive.py
+
+- week7/ — 5 optimization recommendations PDF, 4 labeled charts, and week7_optimization_analysis.ipynb
