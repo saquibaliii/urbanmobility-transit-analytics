@@ -1,0 +1,107 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 7 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 2131 >>
+stream
+BT
+/F1 9.4 Tf
+46 752 Td
+13.8 TL
+(URBANMOBILITY TRANSIT ANALYTICS - 2-PAGE STRATEGIC BRIEF \(PAGE 1 OF 2\)) Tj T*
+(Client: UrbanMobility Transit Analytics \(Smart City Consulting, 60 employees, Bengaluru\)) Tj T*
+(Contract Scope: Government analytics contract across 2 metro cities | Final Capstone \(Week) Tj T*
+(12\)) Tj T*
+() Tj T*
+(1. SITUATION & COVER NOTE \(WHERE TO LOOK FIRST\)) Tj T*
+(- Start with week4/week4_graph_pipeline.py and week5/week5_delay_heatmap.ipynb for core) Tj T*
+(  network and delay visuals, then review week8/outputs/gis_stops_feed.geojson and) Tj T*
+(  week9/week9_dashboard_v1_qa.py for automated CSV-feed refresh checks.) Tj T*
+(- Audited intra-city pack \(p133_*\): 34 routes, 90 master stops \(83 active, 7 unused;) Tj T*
+(  18 per zone across North, South, East, West, Central\), 340 route-stop rows \(34 origins) Tj T*
+(  at seq=1, 0.00 km; 306 directed legs at seq>1\), and 24,000 un-imputed trips across) Tj T*
+(  91 dates and 10 sampled hours in 7-21 \(0 nulls, 0 duplicate rows\).) Tj T*
+(- Separate 20-route inter-city da_* pack \(149-1,980 km\) is excluded from city KPIs.) Tj T*
+() Tj T*
+(2. KEY FINDINGS) Tj T*
+(- Right-skewed delay tail: median 5.30 min, mean 5.98 min, P95 14.00 min, max 24.10 min.) Tj T*
+(- Leg spacing spread: median 1.36 km, Q3 1.92 km, max 2.40 km across 306 directed legs.) Tj T*
+(- Demand & congestion peaks: mean 40.77 boardings/trip \(median 38.00, Q3 59, max 98\) and) Tj T*
+(  congestion_index 1.00-3.00 \(median 1.54, Q3 1.92, P95 2.43\).) Tj T*
+(- Spatial grid & feed safety: WGS84 bounds 18.45-18.58 lat and 73.80-73.92 lon sit on a) Tj T*
+(  30 x 9 lattice; +1 trip append increments unique trip_ids from 24,000 to 24,001.) Tj T*
+() Tj T*
+(3. OPERATIONAL IMPLICATIONS) Tj T*
+(- Planning schedules around mean delay \(5.98 min\) leaves the worst 5% of trips \(14.00+) Tj T*
+(  min\) unbuffered, triggering ripple delays at shared hubs across the 83 active stops.) Tj T*
+(- Adding a city-ID lookup and depot cost rates is required before converting pilot) Tj T*
+(  trip exposure into exact INR budget savings across the two contracted metro cities.) Tj T*
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 7 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 2223 >>
+stream
+BT
+/F1 9.4 Tf
+46 752 Td
+13.8 TL
+(URBANMOBILITY TRANSIT ANALYTICS - 2-PAGE STRATEGIC BRIEF \(PAGE 2 OF 2\)) Tj T*
+() Tj T*
+(4. THREE PRIORITISED RECOMMENDATIONS & EXPECTED IMPACT) Tj T*
+(Priority 1 - Terminal recovery buffers on routes breaching 14.00 min P95 delay:) Tj T*
+(  Target sequence-10 termini on upper-tail routes; expected impact is cutting cascade) Tj T*
+(  carry-over into return trips across the worst 5% delay tail without extra buses.) Tj T*
+(Priority 2 - Peak short-turns on legs above 1.92 km Q3 spacing & 1.92 congestion Q3:) Tj T*
+(  Turn selected peak trips back before outer low-load segments to protect core turnaround) Tj T*
+(  reliability on the longest 25% of directed legs \(1.92-2.40 km\).) Tj T*
+(Priority 3 - Staggered hub departures & headway shift to Q3 >= 59-boarding hours:) Tj T*
+(  Offset shared-stop departures by 2-3 min across top NetworkX centrality stops and shift) Tj T*
+(  existing trips toward high-load windows \(fleet-neutral pending depot shift sign-off\).) Tj T*
+() Tj T*
+(5. FINAL DELIVERABLE INDEX \(REPO: saquibaliii/urbanmobility-transit-analytics\)) Tj T*
+(- Graph-based route analysis \(30+ routes\): week4/ \(PDF, SQL reconciliation, NetworkX\).) Tj T*
+(- Delay pattern heatmap: week5/ \(heatmap PNG, notebook, PDF\) & week6/ \(stats script\).) Tj T*
+(- 5 optimization recommendations: week7/ \(PDF, 4 labeled charts, NetworkX notebook\).) Tj T*
+(- Dashboard updates from CSV feed: week8/ \(GeoJSON, GIS map\) & week9/ \(SQL & +1 QA\).) Tj T*
+(- Mock stakeholder presentation: week10/ \(6-slide PDF & notebook\) & week11/ \(audit\).) Tj T*
+() Tj T*
+(6. 10-MINUTE PRESENTATION PACING & ENGAGEMENT REFLECTION) Tj T*
+(- Pacing: 1.5m scope | 2m delay tail | 1.5m leg spacing | 2m demand/hubs | 1.5m CSV) Tj T*
+(  refresh QA | 1.5m stakeholder Q&A and city-lookup decision.) Tj T*
+(- Reflection: Keeping p133_* city tables separate from da_* inter-city corridors and) Tj T*
+(  reconciling counts in SQL before charting prevented 54->34 route and 340->306 leg) Tj T*
+(errors.) Tj T*
+(  Biggest skill gains: NetworkX MultiDiGraph modeling, WGS84 GeoJSON/GIS checks, and) Tj T*
+(  idempotent CSV pipeline QA. Next step: plug in client city tags and depot cost rates.) Tj T*
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000247 00000 n 
+0000002430 00000 n 
+0000002556 00000 n 
+0000004831 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+4901
+%%EOF

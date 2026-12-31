@@ -26,3 +26,5 @@ python week5/week5_delay_heatmap_prep.py
 - week9/ — Dashboard v1 peer-review PDF, week9_csv_feed_reconciliation.sql, and week9_dashboard_v1_qa.py
 
 - week11/ — Integration & criteria review PDF and verify_integration.py
+
+- week12/ — Final 2-page strategic brief, cover note, deliverable index, and engagement reflection
