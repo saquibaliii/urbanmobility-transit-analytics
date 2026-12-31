@@ -1,5 +1,16 @@
-﻿# Transit Analytics
-- week1: audit script
-- week2: risks PDF
-- week3: SQL check
-- week4: graph build
+﻿# UrbanMobility Transit Analytics
+
+12-week transit analytics project analyzing ridership, delay, congestion, and graph-based route optimization across the `p133_*` intra-city network.
+
+## Folders & Run Commands
+- `week1/` — Stakeholder brief, data inventory PDF, and `audit_completeness.py`
+- `week2/` — EDA summary, technical approach note, delivery risks, and open questions
+- `week3/` — SQLite route data-quality note (`week3_route_quality_audit.sql`) and checklist
+- `week4/` — Graph validation PDF, `week4_reconciliation.sql`, and `week4_graph_pipeline.py`
+- `week5/` — Delay pattern heatmap plan PDF, `week5_stops_quality_check.sql`, and `week5_delay_heatmap_prep.py`
+
+```bash
+pip install pandas networkx
+python week4/week4_graph_pipeline.py
+python week5/week5_delay_heatmap_prep.py
+```
